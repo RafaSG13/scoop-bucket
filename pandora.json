@@ -1,0 +1,22 @@
+{
+    "version": "1.2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/RafaSG13/Pandora/releases/download/v1.2.0/pandora_1.2.0_windows_amd64.zip",
+            "bin": [
+                "pandora.exe"
+            ],
+            "hash": "bde4009f7fa7839cac81a6f9de75b7a0bfd59286efdc29383383b7372372aee3"
+        },
+        "arm64": {
+            "url": "https://github.com/RafaSG13/Pandora/releases/download/v1.2.0/pandora_1.2.0_windows_arm64.zip",
+            "bin": [
+                "pandora.exe"
+            ],
+            "hash": "95b8b25a4ab127bfd57143e5598f8940b9522b736e346db49f6909815604eec7"
+        }
+    },
+    "homepage": "https://github.com/RafaSG13/Pandora",
+    "license": "MIT",
+    "description": "Keyboard-driven terminal vault for secrets, kept in one encrypted file"
+}
